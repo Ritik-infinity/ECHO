@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { motion, useAnimationControls } from 'framer-motion';
+import { motion} from 'framer-motion';
 import { Cloud, Music, Lock, ArrowRight, Activity, Zap } from 'lucide-react';
 import { auth, googleProvider } from '../firebase';
 import { signInWithPopup } from 'firebase/auth';
