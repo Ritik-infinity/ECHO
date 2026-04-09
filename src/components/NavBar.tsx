@@ -2,7 +2,6 @@ import { useState, useRef, useEffect } from 'react';
 import type { FormEvent } from 'react';
 import type { Priority } from './TaskBubble';
 import type { User } from 'firebase/auth';
-import { Howler, Howl } from 'howler';
 import { signInWithPopup, signOut } from 'firebase/auth';
 import { auth, googleProvider } from '../firebase';
 import { Cloud, LogOut, Clock, Music, Trash2, Lock } from 'lucide-react';

@@ -1,12 +1,12 @@
 import { useEffect, useState } from 'react';
 import { motion, useAnimationControls } from 'framer-motion';
-import { Cloud, Music, Lock, ArrowRight, Activity, Zap, CheckCircle2 } from 'lucide-react';
+import { Cloud, Music, Lock, ArrowRight, Activity, Zap } from 'lucide-react';
 import { auth, googleProvider } from '../firebase';
 import { signInWithPopup } from 'firebase/auth';
 
 export const Landing = () => {
   const [isScrolled, setIsScrolled] = useState(false);
-  const bubbleControls = useAnimationControls();
+ 
 
   useEffect(() => {
     const handleScroll = () => {
